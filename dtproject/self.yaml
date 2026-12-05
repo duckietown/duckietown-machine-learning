@@ -1,6 +1,6 @@
-name: "<LIBRARY_NAME_HERE>"
+name: "duckietown-machine-learning"
 maintainer:
-    name: "<YOUR_FULL_NAME>"
-    email: "<YOUR_EMAIL_ADDRESS>"
-description: "<LIBRARY_DESCRIPTION_HERE>"
+    name: "Duckietown"
+    email: "info@duckietown.com"
+description: "Machine learning algorithms for Duckietown."
 version: 0.0.0
