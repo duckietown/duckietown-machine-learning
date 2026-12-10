@@ -1,0 +1,2370 @@
+{
+  "schema_version": 1,
+  "versions": {
+    "python": "3.12.3",
+    "gymnasium": "1.3.0",
+    "numpy": "1.26.4",
+    "tensordict": "0.8.3",
+    "torch": "2.7.1",
+    "torchrl": "0.8.1"
+  },
+  "training_seeds": [
+    109,
+    127,
+    149,
+    167,
+    191
+  ],
+  "runs": [
+    [
+      {
+        "algorithm": "a2c",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 48000,
+        "updates": 1508,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1836.6767578125,
+          -1638.8536376953125,
+          -1359.5804443359375,
+          -1628.7100830078125,
+          -1299.2940673828125
+        ],
+        "trained_returns": [
+          -1364.8099365234375,
+          -1482.610107421875,
+          -1091.455810546875,
+          -1036.4053955078125,
+          -1162.8255615234375
+        ],
+        "baseline_mean_return": -1552.622998046875,
+        "trained_mean_return": -1227.6213623046874,
+        "mean_improvement": 325.00163574218755,
+        "minimum_improvement": 150,
+        "training_seconds": 3.771938295001746,
+        "transitions_per_second": 12725.552818190463
+      },
+      {
+        "algorithm": "a2c",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 20003,
+        "updates": 318,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          151.0,
+          141.0,
+          136.0,
+          139.0,
+          137.0
+        ],
+        "baseline_mean_return": 10.0,
+        "trained_mean_return": 140.8,
+        "mean_improvement": 130.8,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9919054809943191,
+        "transitions_per_second": 20166.235980416528
+      },
+      {
+        "algorithm": "bc",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1835.74560546875,
+          -1639.3134765625,
+          -1360.3125,
+          -1627.957275390625,
+          -1298.649658203125
+        ],
+        "trained_returns": [
+          -893.4209594726562,
+          -801.3694458007812,
+          -746.5283203125,
+          -803.75146484375,
+          -748.5761108398438
+        ],
+        "baseline_mean_return": -1552.395703125,
+        "trained_mean_return": -798.7292602539062,
+        "mean_improvement": 753.6664428710938,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6547328469969216,
+        "transitions_per_second": 6109.36203727504
+      },
+      {
+        "algorithm": "bc",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 10.0,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.0,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6647765609959606,
+        "transitions_per_second": 6017.059316903782
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 626,
+        "learner_steps": 3374,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1835.74560546875,
+          -1639.3134765625,
+          -1360.3125,
+          -1627.957275390625,
+          -1298.649658203125
+        ],
+        "trained_returns": [
+          -524.5687866210938,
+          -368.8828430175781,
+          -371.009033203125,
+          -238.48304748535156,
+          -246.90194702148438
+        ],
+        "baseline_mean_return": -1552.395703125,
+        "trained_mean_return": -349.96913146972656,
+        "mean_improvement": 1202.4265716552734,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6706739289948018,
+        "transitions_per_second": 5964.15012880425
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 622,
+        "learner_steps": 3378,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 10.0,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.0,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6451800139984698,
+        "transitions_per_second": 6199.820070696559
+      },
+      {
+        "algorithm": "ddpg",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1835.74560546875,
+          -1639.3134765625,
+          -1360.3125,
+          -1627.957275390625,
+          -1298.649658203125
+        ],
+        "trained_returns": [
+          -249.60885620117188,
+          -121.29188537597656,
+          -121.03742980957031,
+          -116.54432678222656,
+          -123.16228485107422
+        ],
+        "baseline_mean_return": -1552.395703125,
+        "trained_mean_return": -146.3289566040039,
+        "mean_improvement": 1406.066746520996,
+        "minimum_improvement": 200,
+        "training_seconds": 15.28461632199469,
+        "transitions_per_second": 785.1031224599272
+      },
+      {
+        "algorithm": "dqn",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 6007,
+        "updates": 5495,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          339.0,
+          215.0,
+          189.0,
+          223.0,
+          214.0
+        ],
+        "baseline_mean_return": 10.0,
+        "trained_mean_return": 236.0,
+        "mean_improvement": 226.0,
+        "minimum_improvement": 75,
+        "training_seconds": 4.161369524998008,
+        "transitions_per_second": 1443.515161034125
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 64000,
+        "updates": 4024,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1836.6767578125,
+          -1638.8536376953125,
+          -1359.5804443359375,
+          -1628.7100830078125,
+          -1299.2940673828125
+        ],
+        "trained_returns": [
+          -417.1051330566406,
+          -264.3394470214844,
+          -126.855224609375,
+          -257.5578918457031,
+          -127.76324462890625
+        ],
+        "baseline_mean_return": -1552.622998046875,
+        "trained_mean_return": -238.72418823242188,
+        "mean_improvement": 1313.898809814453,
+        "minimum_improvement": 150,
+        "training_seconds": 6.929134679994604,
+        "transitions_per_second": 9236.3625410222
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12002,
+        "updates": 760,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          255.0,
+          228.0,
+          206.0,
+          224.0,
+          196.0
+        ],
+        "baseline_mean_return": 10.0,
+        "trained_mean_return": 221.8,
+        "mean_improvement": 211.8,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9743842110037804,
+        "transitions_per_second": 12317.52307196759
+      },
+      {
+        "algorithm": "sac",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1836.6767578125,
+          -1638.8536376953125,
+          -1359.5804443359375,
+          -1628.7100830078125,
+          -1299.2940673828125
+        ],
+        "trained_returns": [
+          -245.3716583251953,
+          -122.00003814697266,
+          -118.77333068847656,
+          -117.13224029541016,
+          -121.52328491210938
+        ],
+        "baseline_mean_return": -1552.622998046875,
+        "trained_mean_return": -144.96011047363282,
+        "mean_improvement": 1407.6628875732422,
+        "minimum_improvement": 200,
+        "training_seconds": 29.93487608799478,
+        "transitions_per_second": 400.8702078714311
+      },
+      {
+        "algorithm": "td3",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 109,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1835.74560546875,
+          -1639.3134765625,
+          -1360.3125,
+          -1627.957275390625,
+          -1298.649658203125
+        ],
+        "trained_returns": [
+          -393.04217529296875,
+          -265.56195068359375,
+          -263.9911193847656,
+          -116.58137512207031,
+          -125.81365966796875
+        ],
+        "baseline_mean_return": -1552.395703125,
+        "trained_mean_return": -232.99805603027343,
+        "mean_improvement": 1319.3976470947266,
+        "minimum_improvement": 200,
+        "training_seconds": 18.710218637999787,
+        "transitions_per_second": 641.3607575717168
+      }
+    ],
+    [
+      {
+        "algorithm": "a2c",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 48000,
+        "updates": 1508,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1896.9541015625,
+          -1780.3826904296875,
+          -1565.7244873046875,
+          -1774.11474609375,
+          -1481.6507568359375
+        ],
+        "trained_returns": [
+          -667.344970703125,
+          -1065.6536865234375,
+          -263.7647705078125,
+          -390.9931335449219,
+          -131.1448516845703
+        ],
+        "baseline_mean_return": -1699.7653564453126,
+        "trained_mean_return": -503.78028259277346,
+        "mean_improvement": 1195.9850738525392,
+        "minimum_improvement": 150,
+        "training_seconds": 3.757460425993486,
+        "transitions_per_second": 12774.585639796494
+      },
+      {
+        "algorithm": "a2c",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 20003,
+        "updates": 318,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 9.6,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.4,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9434780209994642,
+        "transitions_per_second": 21201.341795763317
+      },
+      {
+        "algorithm": "bc",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1883.3392333984375,
+          -1750.232421875,
+          -1517.1134033203125,
+          -1777.3800048828125,
+          -1514.309814453125
+        ],
+        "trained_returns": [
+          -876.847412109375,
+          -779.8966674804688,
+          -746.377685546875,
+          -819.557861328125,
+          -747.7816772460938
+        ],
+        "baseline_mean_return": -1688.4749755859375,
+        "trained_mean_return": -794.0922607421875,
+        "mean_improvement": 894.38271484375,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6352510479991906,
+        "transitions_per_second": 6296.723181486347
+      },
+      {
+        "algorithm": "bc",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 9.6,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.4,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6456491319986526,
+        "transitions_per_second": 6195.315383787038
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 625,
+        "learner_steps": 3375,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1883.3392333984375,
+          -1750.232421875,
+          -1517.1134033203125,
+          -1777.3800048828125,
+          -1514.309814453125
+        ],
+        "trained_returns": [
+          -501.7384948730469,
+          -368.2435302734375,
+          -119.22230529785156,
+          -238.17552185058594,
+          -246.6033477783203
+        ],
+        "baseline_mean_return": -1688.4749755859375,
+        "trained_mean_return": -294.79664001464846,
+        "mean_improvement": 1393.6783355712892,
+        "minimum_improvement": 200,
+        "training_seconds": 0.680490427002951,
+        "transitions_per_second": 5878.113550571158
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 608,
+        "learner_steps": 3392,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 9.6,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.4,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6775680589998956,
+        "transitions_per_second": 5903.466001487855
+      },
+      {
+        "algorithm": "ddpg",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1883.3392333984375,
+          -1750.232421875,
+          -1517.1134033203125,
+          -1777.3800048828125,
+          -1514.309814453125
+        ],
+        "trained_returns": [
+          -285.3139953613281,
+          -124.62201690673828,
+          -123.90328979492188,
+          -121.79552459716797,
+          -126.45624542236328
+        ],
+        "baseline_mean_return": -1688.4749755859375,
+        "trained_mean_return": -156.4182144165039,
+        "mean_improvement": 1532.0567611694337,
+        "minimum_improvement": 200,
+        "training_seconds": 14.968950508999114,
+        "transitions_per_second": 801.6594077711577
+      },
+      {
+        "algorithm": "dqn",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 6002,
+        "updates": 5490,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          13.0,
+          13.0,
+          17.0,
+          16.0,
+          18.0
+        ],
+        "trained_returns": [
+          167.0,
+          406.0,
+          264.0,
+          256.0,
+          384.0
+        ],
+        "baseline_mean_return": 15.4,
+        "trained_mean_return": 295.4,
+        "mean_improvement": 280.0,
+        "minimum_improvement": 75,
+        "training_seconds": 3.7024557200056734,
+        "transitions_per_second": 1621.0862340821736
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 64000,
+        "updates": 4024,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1896.9541015625,
+          -1780.3826904296875,
+          -1565.7244873046875,
+          -1774.11474609375,
+          -1481.6507568359375
+        ],
+        "trained_returns": [
+          -1055.2578125,
+          -270.93914794921875,
+          -130.10055541992188,
+          -405.4110107421875,
+          -128.58457946777344
+        ],
+        "baseline_mean_return": -1699.7653564453126,
+        "trained_mean_return": -398.0586212158203,
+        "mean_improvement": 1301.7067352294923,
+        "minimum_improvement": 150,
+        "training_seconds": 6.4782017469988205,
+        "transitions_per_second": 9879.284792210972
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 760,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          9.0,
+          9.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          256.0,
+          252.0,
+          353.0,
+          500.0,
+          405.0
+        ],
+        "baseline_mean_return": 9.6,
+        "trained_mean_return": 353.2,
+        "mean_improvement": 343.59999999999997,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9538944800005993,
+        "transitions_per_second": 12580.007801274267
+      },
+      {
+        "algorithm": "sac",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1896.9541015625,
+          -1780.3826904296875,
+          -1565.7244873046875,
+          -1774.11474609375,
+          -1481.6507568359375
+        ],
+        "trained_returns": [
+          -244.9591064453125,
+          -120.90312957763672,
+          -118.8134536743164,
+          -116.79530334472656,
+          -121.67694091796875
+        ],
+        "baseline_mean_return": -1699.7653564453126,
+        "trained_mean_return": -144.62958679199218,
+        "mean_improvement": 1555.1357696533205,
+        "minimum_improvement": 200,
+        "training_seconds": 25.916360112001712,
+        "transitions_per_second": 463.0279849539084
+      },
+      {
+        "algorithm": "td3",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 127,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1883.3392333984375,
+          -1750.232421875,
+          -1517.1134033203125,
+          -1777.3800048828125,
+          -1514.309814453125
+        ],
+        "trained_returns": [
+          -395.44232177734375,
+          -254.92257690429688,
+          -265.7247009277344,
+          -116.70905303955078,
+          -129.71502685546875
+        ],
+        "baseline_mean_return": -1688.4749755859375,
+        "trained_mean_return": -232.50273590087892,
+        "mean_improvement": 1455.9722396850586,
+        "minimum_improvement": 200,
+        "training_seconds": 17.90243648300384,
+        "transitions_per_second": 670.2998226745574
+      }
+    ],
+    [
+      {
+        "algorithm": "a2c",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 48000,
+        "updates": 1508,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1578.9501953125,
+          -1189.30419921875,
+          -1168.53271484375,
+          -1189.3624267578125,
+          -1193.52099609375
+        ],
+        "trained_returns": [
+          -684.8738403320312,
+          -961.2880859375,
+          -267.0243835449219,
+          -401.2835388183594,
+          -1160.3768310546875
+        ],
+        "baseline_mean_return": -1263.9341064453124,
+        "trained_mean_return": -694.9693359375,
+        "mean_improvement": 568.9647705078124,
+        "minimum_improvement": 150,
+        "training_seconds": 3.8239348529968993,
+        "transitions_per_second": 12552.515104273123
+      },
+      {
+        "algorithm": "a2c",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 20003,
+        "updates": 317,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.8,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9624800419987878,
+        "transitions_per_second": 20782.76860521664
+      },
+      {
+        "algorithm": "bc",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1580.773193359375,
+          -1186.533935546875,
+          -1169.7816162109375,
+          -1189.75537109375,
+          -1195.94189453125
+        ],
+        "trained_returns": [
+          -800.794677734375,
+          -742.6481323242188,
+          -743.050537109375,
+          -742.2750854492188,
+          -745.5009155273438
+        ],
+        "baseline_mean_return": -1264.5572021484375,
+        "trained_mean_return": -754.8538696289063,
+        "mean_improvement": 509.70333251953116,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6511843240004964,
+        "transitions_per_second": 6142.6540114269565
+      },
+      {
+        "algorithm": "bc",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.8,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6506087749949074,
+        "transitions_per_second": 6148.087996555702
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 636,
+        "learner_steps": 3364,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1580.773193359375,
+          -1186.533935546875,
+          -1169.7816162109375,
+          -1189.75537109375,
+          -1195.94189453125
+        ],
+        "trained_returns": [
+          -273.4996032714844,
+          -244.2916717529297,
+          -119.19696807861328,
+          -238.98434448242188,
+          -121.49408721923828
+        ],
+        "baseline_mean_return": -1264.5572021484375,
+        "trained_mean_return": -199.4933349609375,
+        "mean_improvement": 1065.0638671875,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6873371350011439,
+        "transitions_per_second": 5819.560440297385
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 633,
+        "learner_steps": 3367,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 490.8,
+        "minimum_improvement": 100,
+        "training_seconds": 0.697281546999875,
+        "transitions_per_second": 5736.563683938587
+      },
+      {
+        "algorithm": "ddpg",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1580.773193359375,
+          -1186.533935546875,
+          -1169.7816162109375,
+          -1189.75537109375,
+          -1195.94189453125
+        ],
+        "trained_returns": [
+          -246.56300354003906,
+          -123.45503234863281,
+          -121.09844970703125,
+          -117.00714111328125,
+          -122.64891815185547
+        ],
+        "baseline_mean_return": -1264.5572021484375,
+        "trained_mean_return": -146.15450897216797,
+        "mean_improvement": 1118.4026931762694,
+        "minimum_improvement": 200,
+        "training_seconds": 15.373093223999604,
+        "transitions_per_second": 780.584611382326
+      },
+      {
+        "algorithm": "dqn",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 6002,
+        "updates": 5490,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          212.0,
+          162.0,
+          140.0,
+          161.0,
+          159.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 166.8,
+        "mean_improvement": 157.60000000000002,
+        "minimum_improvement": 75,
+        "training_seconds": 3.756141743004264,
+        "transitions_per_second": 1597.9162690488454
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 64000,
+        "updates": 4024,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1578.9501953125,
+          -1189.30419921875,
+          -1168.53271484375,
+          -1189.3624267578125,
+          -1193.52099609375
+        ],
+        "trained_returns": [
+          -502.93975830078125,
+          -270.5681457519531,
+          -128.64559936523438,
+          -265.0613708496094,
+          -127.63190460205078
+        ],
+        "baseline_mean_return": -1263.9341064453124,
+        "trained_mean_return": -258.96935577392577,
+        "mean_improvement": 1004.9647506713866,
+        "minimum_improvement": 150,
+        "training_seconds": 6.454541044004145,
+        "transitions_per_second": 9915.499733238492
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12005,
+        "updates": 760,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          418.0,
+          500.0,
+          320.0,
+          500.0,
+          376.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 422.8,
+        "mean_improvement": 413.6,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9694779599958565,
+        "transitions_per_second": 12382.952986420969
+      },
+      {
+        "algorithm": "sac",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1578.9501953125,
+          -1189.30419921875,
+          -1168.53271484375,
+          -1189.3624267578125,
+          -1193.52099609375
+        ],
+        "trained_returns": [
+          -243.8061981201172,
+          -122.2599105834961,
+          -119.40011596679688,
+          -117.69947814941406,
+          -122.02942657470703
+        ],
+        "baseline_mean_return": -1263.9341064453124,
+        "trained_mean_return": -145.03902587890624,
+        "mean_improvement": 1118.8950805664062,
+        "minimum_improvement": 200,
+        "training_seconds": 25.84493759599718,
+        "transitions_per_second": 464.30756334496004
+      },
+      {
+        "algorithm": "td3",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 149,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1580.773193359375,
+          -1186.533935546875,
+          -1169.7816162109375,
+          -1189.75537109375,
+          -1195.94189453125
+        ],
+        "trained_returns": [
+          -233.61683654785156,
+          -120.25608825683594,
+          -122.29289245605469,
+          -117.03559112548828,
+          -122.57158660888672
+        ],
+        "baseline_mean_return": -1264.5572021484375,
+        "trained_mean_return": -143.15459899902345,
+        "mean_improvement": 1121.402603149414,
+        "minimum_improvement": 200,
+        "training_seconds": 17.552329608995933,
+        "transitions_per_second": 683.6699325569724
+      }
+    ],
+    [
+      {
+        "algorithm": "a2c",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 48000,
+        "updates": 1508,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1810.707763671875,
+          -1647.964599609375,
+          -1338.2802734375,
+          -1584.72900390625,
+          -1195.2646484375
+        ],
+        "trained_returns": [
+          -431.8432922363281,
+          -1035.9051513671875,
+          -1227.5535888671875,
+          -1207.9398193359375,
+          -1349.7913818359375
+        ],
+        "baseline_mean_return": -1515.3892578125,
+        "trained_mean_return": -1050.6066467285157,
+        "mean_improvement": 464.7826110839844,
+        "minimum_improvement": 150,
+        "training_seconds": 3.7430055509976228,
+        "transitions_per_second": 12823.918999320364
+      },
+      {
+        "algorithm": "a2c",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 20000,
+        "updates": 317,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          15.0,
+          14.0,
+          11.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 12.4,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 487.6,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9369498809974175,
+        "transitions_per_second": 21345.858946808625
+      },
+      {
+        "algorithm": "bc",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1831.131103515625,
+          -1646.8724365234375,
+          -1330.913818359375,
+          -1604.2252197265625,
+          -1227.0770263671875
+        ],
+        "trained_returns": [
+          -812.8255615234375,
+          -743.1016235351562,
+          -742.2003173828125,
+          -741.9178466796875,
+          -744.490966796875
+        ],
+        "baseline_mean_return": -1528.0439208984376,
+        "trained_mean_return": -756.9072631835937,
+        "mean_improvement": 771.1366577148439,
+        "minimum_improvement": 200,
+        "training_seconds": 0.5822701879951637,
+        "transitions_per_second": 6869.663057579076
+      },
+      {
+        "algorithm": "bc",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          15.0,
+          14.0,
+          11.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 12.4,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 487.6,
+        "minimum_improvement": 100,
+        "training_seconds": 0.5807917109996197,
+        "transitions_per_second": 6887.15063291015
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 621,
+        "learner_steps": 3379,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1831.131103515625,
+          -1646.8724365234375,
+          -1330.913818359375,
+          -1604.2252197265625,
+          -1227.0770263671875
+        ],
+        "trained_returns": [
+          -317.0160827636719,
+          -243.25344848632812,
+          -118.91970825195312,
+          -237.81985473632812,
+          -121.84159851074219
+        ],
+        "baseline_mean_return": -1528.0439208984376,
+        "trained_mean_return": -207.7701385498047,
+        "mean_improvement": 1320.273782348633,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6326455449961941,
+        "transitions_per_second": 6322.655761409122
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 626,
+        "learner_steps": 3374,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          15.0,
+          14.0,
+          11.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 12.4,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 487.6,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6391921249960433,
+        "transitions_per_second": 6257.899375754607
+      },
+      {
+        "algorithm": "ddpg",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1831.131103515625,
+          -1646.8724365234375,
+          -1330.913818359375,
+          -1604.2252197265625,
+          -1227.0770263671875
+        ],
+        "trained_returns": [
+          -1374.6776123046875,
+          -1491.4776611328125,
+          -1102.029052734375,
+          -1097.28271484375,
+          -988.3439331054688
+        ],
+        "baseline_mean_return": -1528.0439208984376,
+        "trained_mean_return": -1210.7621948242188,
+        "mean_improvement": 317.2817260742188,
+        "minimum_improvement": 200,
+        "training_seconds": 14.147218758000236,
+        "transitions_per_second": 848.22325895074
+      },
+      {
+        "algorithm": "dqn",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 6006,
+        "updates": 5494,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          125.0,
+          264.0,
+          176.0,
+          185.0,
+          207.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 191.4,
+        "mean_improvement": 182.20000000000002,
+        "minimum_improvement": 75,
+        "training_seconds": 3.516530404005607,
+        "transitions_per_second": 1707.93347703142
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 64000,
+        "updates": 4024,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1810.707763671875,
+          -1647.964599609375,
+          -1338.2802734375,
+          -1584.72900390625,
+          -1195.2646484375
+        ],
+        "trained_returns": [
+          -451.7023620605469,
+          -265.9454650878906,
+          -125.77279663085938,
+          -257.57244873046875,
+          -128.0189666748047
+        ],
+        "baseline_mean_return": -1515.3892578125,
+        "trained_mean_return": -245.80240783691406,
+        "mean_improvement": 1269.5868499755861,
+        "minimum_improvement": 150,
+        "training_seconds": 6.4456317639997,
+        "transitions_per_second": 9929.20513353778
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12003,
+        "updates": 760,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          15.0,
+          14.0,
+          11.0,
+          11.0,
+          11.0
+        ],
+        "trained_returns": [
+          180.0,
+          192.0,
+          233.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 12.4,
+        "trained_mean_return": 321.0,
+        "mean_improvement": 308.6,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9468024169982527,
+        "transitions_per_second": 12677.407434229386
+      },
+      {
+        "algorithm": "sac",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1810.707763671875,
+          -1647.964599609375,
+          -1338.2802734375,
+          -1584.72900390625,
+          -1195.2646484375
+        ],
+        "trained_returns": [
+          -245.63580322265625,
+          -123.41058349609375,
+          -119.22281646728516,
+          -117.00993347167969,
+          -121.29298400878906
+        ],
+        "baseline_mean_return": -1515.3892578125,
+        "trained_mean_return": -145.31442413330078,
+        "mean_improvement": 1370.0748336791994,
+        "minimum_improvement": 200,
+        "training_seconds": 25.274758644998656,
+        "transitions_per_second": 474.78198183999467
+      },
+      {
+        "algorithm": "td3",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 167,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1831.131103515625,
+          -1646.8724365234375,
+          -1330.913818359375,
+          -1604.2252197265625,
+          -1227.0770263671875
+        ],
+        "trained_returns": [
+          -241.80946350097656,
+          -119.48689270019531,
+          -118.87531280517578,
+          -116.46458435058594,
+          -123.50261688232422
+        ],
+        "baseline_mean_return": -1528.0439208984376,
+        "trained_mean_return": -144.02777404785155,
+        "mean_improvement": 1384.016146850586,
+        "minimum_improvement": 200,
+        "training_seconds": 17.32597058799729,
+        "transitions_per_second": 692.601891423797
+      }
+    ],
+    [
+      {
+        "algorithm": "a2c",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 48000,
+        "updates": 1508,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1579.9146728515625,
+          -1131.636962890625,
+          -1172.5477294921875,
+          -1188.5986328125,
+          -1185.384521484375
+        ],
+        "trained_returns": [
+          -1367.30712890625,
+          -1484.0303955078125,
+          -986.3729248046875,
+          -376.62420654296875,
+          -132.5606689453125
+        ],
+        "baseline_mean_return": -1251.61650390625,
+        "trained_mean_return": -869.3790649414062,
+        "mean_improvement": 382.2374389648438,
+        "minimum_improvement": 150,
+        "training_seconds": 3.7939384560013423,
+        "transitions_per_second": 12651.760316267771
+      },
+      {
+        "algorithm": "a2c",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 20001,
+        "updates": 318,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          13.0,
+          13.0,
+          11.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 11.4,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 488.6,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9216739469993627,
+        "transitions_per_second": 21700.73274297926
+      },
+      {
+        "algorithm": "bc",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1525.886962890625,
+          -1221.1136474609375,
+          -1243.48681640625,
+          -1157.8209228515625,
+          -1311.3551025390625
+        ],
+        "trained_returns": [
+          -871.8355712890625,
+          -773.354736328125,
+          -742.5795288085938,
+          -759.9808349609375,
+          -744.7867431640625
+        ],
+        "baseline_mean_return": -1291.9326904296875,
+        "trained_mean_return": -778.5074829101562,
+        "mean_improvement": 513.4252075195312,
+        "minimum_improvement": 200,
+        "training_seconds": 0.565397441998357,
+        "transitions_per_second": 7074.6694322887015
+      },
+      {
+        "algorithm": "bc",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 4000,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          13.0,
+          13.0,
+          11.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 11.4,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 488.6,
+        "minimum_improvement": 100,
+        "training_seconds": 0.5660621589995571,
+        "transitions_per_second": 7066.361770356618
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 623,
+        "learner_steps": 3377,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1525.886962890625,
+          -1221.1136474609375,
+          -1243.48681640625,
+          -1157.8209228515625,
+          -1311.3551025390625
+        ],
+        "trained_returns": [
+          -388.3691711425781,
+          -242.85523986816406,
+          -243.96832275390625,
+          -363.4389953613281,
+          -121.46246337890625
+        ],
+        "baseline_mean_return": -1291.9326904296875,
+        "trained_mean_return": -272.0188385009766,
+        "mean_improvement": 1019.9138519287109,
+        "minimum_improvement": 200,
+        "training_seconds": 0.6295277159952093,
+        "transitions_per_second": 6353.969647986777
+      },
+      {
+        "algorithm": "dagger",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 4000,
+        "updates": 2000,
+        "expert_steps": 616,
+        "learner_steps": 3384,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          13.0,
+          13.0,
+          11.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 11.4,
+        "trained_mean_return": 500.0,
+        "mean_improvement": 488.6,
+        "minimum_improvement": 100,
+        "training_seconds": 0.6287383310045698,
+        "transitions_per_second": 6361.947097465778
+      },
+      {
+        "algorithm": "ddpg",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1525.886962890625,
+          -1221.1136474609375,
+          -1243.48681640625,
+          -1157.8209228515625,
+          -1311.3551025390625
+        ],
+        "trained_returns": [
+          -1375.7891845703125,
+          -1491.493896484375,
+          -1166.0750732421875,
+          -116.35224151611328,
+          -123.84262084960938
+        ],
+        "baseline_mean_return": -1291.9326904296875,
+        "trained_mean_return": -854.7106033325196,
+        "mean_improvement": 437.2220870971679,
+        "minimum_improvement": 200,
+        "training_seconds": 14.032622531005472,
+        "transitions_per_second": 855.1502025715909
+      },
+      {
+        "algorithm": "dqn",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 6000,
+        "updates": 5488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          10.0,
+          10.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "trained_returns": [
+          162.0,
+          190.0,
+          216.0,
+          188.0,
+          190.0
+        ],
+        "baseline_mean_return": 9.2,
+        "trained_mean_return": 189.2,
+        "mean_improvement": 180.0,
+        "minimum_improvement": 75,
+        "training_seconds": 3.4706272140028886,
+        "transitions_per_second": 1728.794142969861
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 64000,
+        "updates": 4024,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1579.9146728515625,
+          -1131.636962890625,
+          -1172.5477294921875,
+          -1188.5986328125,
+          -1185.384521484375
+        ],
+        "trained_returns": [
+          -398.0496826171875,
+          -265.4140930175781,
+          -125.92974090576172,
+          -252.0190887451172,
+          -126.74736785888672
+        ],
+        "baseline_mean_return": -1251.61650390625,
+        "trained_mean_return": -233.63199462890626,
+        "mean_improvement": 1017.9845092773438,
+        "minimum_improvement": 150,
+        "training_seconds": 6.603566923004109,
+        "transitions_per_second": 9691.731869491674
+      },
+      {
+        "algorithm": "ppo",
+        "environment": "CartPole-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12005,
+        "updates": 760,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          13.0,
+          13.0,
+          11.0,
+          10.0,
+          10.0
+        ],
+        "trained_returns": [
+          203.0,
+          209.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "baseline_mean_return": 11.4,
+        "trained_mean_return": 382.4,
+        "mean_improvement": 371.0,
+        "minimum_improvement": 75,
+        "training_seconds": 0.9450454079997144,
+        "transitions_per_second": 12703.093309992179
+      },
+      {
+        "algorithm": "sac",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1579.9146728515625,
+          -1131.636962890625,
+          -1172.5477294921875,
+          -1188.5986328125,
+          -1185.384521484375
+        ],
+        "trained_returns": [
+          -245.32620239257812,
+          -244.148681640625,
+          -118.82373046875,
+          -117.35564422607422,
+          -121.52078247070312
+        ],
+        "baseline_mean_return": -1251.61650390625,
+        "trained_mean_return": -169.43500823974608,
+        "mean_improvement": 1082.181495666504,
+        "minimum_improvement": 200,
+        "training_seconds": 25.599606764000782,
+        "transitions_per_second": 468.7572004768016
+      },
+      {
+        "algorithm": "td3",
+        "environment": "Pendulum-v1",
+        "execution": "local",
+        "device": "cpu",
+        "replicas": 8,
+        "transitions": 12000,
+        "updates": 11488,
+        "expert_steps": 0,
+        "learner_steps": 0,
+        "training_seed": 191,
+        "evaluation_seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "baseline_returns": [
+          -1525.886962890625,
+          -1221.1136474609375,
+          -1243.48681640625,
+          -1157.8209228515625,
+          -1311.3551025390625
+        ],
+        "trained_returns": [
+          -1375.789306640625,
+          -1491.493896484375,
+          -1165.3485107421875,
+          -116.35636901855469,
+          -121.55269622802734
+        ],
+        "baseline_mean_return": -1291.9326904296875,
+        "trained_mean_return": -854.1081558227539,
+        "mean_improvement": 437.8245346069335,
+        "minimum_improvement": 200,
+        "training_seconds": 17.412913911000942,
+        "transitions_per_second": 689.1437045708226
+      }
+    ]
+  ]
+}

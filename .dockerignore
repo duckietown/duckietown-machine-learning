@@ -1,8 +1,7 @@
 **
-!setup.py
+!pyproject.toml
+!README.md
+!requirements.txt
 !src
 src/*.egg-info
-!Makefile*
-!requirements*
-!.compmake.rc
-!.dtproject
+**/__pycache__
