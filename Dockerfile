@@ -1,14 +1,12 @@
-FROM python:3.11
+FROM python:3.12-slim
 
 WORKDIR /code
 COPY requirements.txt .
-RUN python3 -m pip install -r requirements.txt
+RUN python -m pip install --no-cache-dir -r requirements.txt
+RUN python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
 
-COPY . .
+COPY pyproject.toml README.md ./
+COPY src ./src
+RUN python -m pip install --no-cache-dir '.[rl]'
 
-ENV DISABLE_CONTRACTS=1
-
-RUN python setup.py develop --no-deps
-
-# run it once to see everything OK
-CMD ["make test"]
+CMD ["python", "-m", "pytest"]

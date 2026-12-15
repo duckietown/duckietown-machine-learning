@@ -22,3 +22,9 @@ parts:
             sections:
                 - file: part_2/chapter_c/section_1
                 - file: part_2/chapter_c/section_2
+    - caption: Duckiematrix learning recipes
+      chapters:
+          - file: tabular-q-learning
+    - caption: Machine Learning Viewer
+      chapters:
+          - file: viewer-integration

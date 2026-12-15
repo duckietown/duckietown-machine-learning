@@ -1,0 +1,321 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Machine Learning Viewer Gym exports (session schema versions 2, 3, and 4)",
+  "description": "Structural checks for snapshots, recording manifests, and individual decision entries. See the integration guide for byte limits and relationships between fields and entries.",
+  "oneOf": [
+    { "$ref": "#/$defs/snapshot" },
+    { "$ref": "#/$defs/manifest" },
+    { "$ref": "#/$defs/decision" }
+  ],
+  "$defs": {
+    "index": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+    "positiveIndex": { "$ref": "#/$defs/index", "minimum": 1 },
+    "dimension": { "type": "integer", "minimum": 1, "maximum": 4194304 },
+    "rgbShape": {
+      "type": "array",
+      "minItems": 3,
+      "prefixItems": [
+        { "const": 3 },
+        { "$ref": "#/$defs/dimension" },
+        { "$ref": "#/$defs/dimension" }
+      ],
+      "items": false
+    },
+    "numbers": { "type": "array", "items": { "type": "number" } },
+    "nullableNumbers": {
+      "anyOf": [{ "$ref": "#/$defs/numbers" }, { "type": "null" }]
+    },
+    "environment": {
+      "type": "object",
+      "required": ["name", "port", "environment"],
+      "properties": {
+        "name": { "type": "string" },
+        "port": { "$ref": "#/$defs/positiveIndex" },
+        "environment": { "$ref": "#/$defs/index" }
+      }
+    },
+    "layer": {
+      "type": "object",
+      "required": ["id", "type"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "type": "string" },
+        "inputs": { "$ref": "#/$defs/positiveIndex" },
+        "outputs": { "$ref": "#/$defs/positiveIndex" }
+      }
+    },
+    "network": {
+      "type": "object",
+      "required": ["id", "label", "output", "layers"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "output": { "type": "string" },
+        "layers": { "type": "array", "items": { "$ref": "#/$defs/layer" } }
+      }
+    },
+    "policyLabel": { "type": "string", "pattern": "\\S", "maxLength": 128 },
+    "observation": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["numeric", "pooled-rgb"] },
+        "source": { "$ref": "#/$defs/policyLabel" },
+        "coordinate_frame": { "$ref": "#/$defs/policyLabel" },
+        "preprocessing": { "$ref": "#/$defs/policyLabel" },
+        "input_networks": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/policyLabel" }
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": { "$ref": "#/$defs/policyLabel" },
+              "unit": { "$ref": "#/$defs/policyLabel" }
+            }
+          }
+        },
+        "shape": { "$ref": "#/$defs/rgbShape" }
+      },
+      "if": { "properties": { "kind": { "const": "numeric" } } },
+      "then": { "required": ["fields"], "properties": { "shape": false } },
+      "else": { "required": ["shape"], "properties": { "fields": false } }
+    },
+    "policyTable": {
+      "type": "object",
+      "required": ["label", "model_revision", "action_labels", "values"],
+      "properties": {
+        "label": { "$ref": "#/$defs/policyLabel" },
+        "model_revision": { "$ref": "#/$defs/index" },
+        "action_labels": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "items": { "$ref": "#/$defs/policyLabel" }
+        },
+        "state_labels": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 256,
+          "items": { "$ref": "#/$defs/policyLabel" }
+        },
+        "values": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 256,
+          "items": { "$ref": "#/$defs/numbers", "minItems": 1, "maxItems": 32 }
+        }
+      }
+    },
+    "session": {
+      "type": "object",
+      "required": [
+        "schema_version", "session", "run", "algorithm", "environments",
+        "action_space", "action_mapping", "networks"
+      ],
+      "properties": {
+        "schema_version": { "enum": [2, 3, 4] },
+        "session": { "type": "string" },
+        "run": { "type": "string" },
+        "algorithm": { "type": "string" },
+        "environments": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/environment" }
+        },
+        "feature_shape": { "$ref": "#/$defs/rgbShape" },
+        "observation_labels": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": { "type": "string", "pattern": "\\S" }
+        },
+        "action_space": { "type": "string" },
+        "action_mapping": { "type": "string" },
+        "networks": { "type": "array", "items": { "$ref": "#/$defs/network" } },
+        "policy_table": { "$ref": "#/$defs/policyTable" },
+        "observation": { "$ref": "#/$defs/observation" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "schema_version": { "const": 2 } } },
+          "then": { "required": ["feature_shape"] }
+        },
+        {
+          "if": { "properties": { "schema_version": { "const": 3 } } },
+          "then": {
+            "required": ["observation_labels"],
+            "properties": { "feature_shape": false, "networks": { "maxItems": 0 } }
+          }
+        },
+        {
+          "if": { "properties": { "schema_version": { "const": 4 } } },
+          "then": {
+            "required": ["observation"],
+            "properties": { "feature_shape": false, "observation_labels": false }
+          }
+        }
+      ]
+    },
+    "frame": {
+      "type": ["object", "null"],
+      "required": ["width", "height", "rgb"],
+      "properties": {
+        "width": { "$ref": "#/$defs/dimension" },
+        "height": { "$ref": "#/$defs/dimension" },
+        "rgb": { "type": "string", "contentEncoding": "base64" }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "required": [
+        "episode", "episode_step", "reward", "episode_return",
+        "lane_progress_m", "episode_progress_m", "terminated", "truncated"
+      ],
+      "properties": {
+        "episode": { "$ref": "#/$defs/positiveIndex" },
+        "episode_step": { "$ref": "#/$defs/positiveIndex" },
+        "reward": { "type": "number" },
+        "episode_return": { "type": "number" },
+        "lane_progress_m": { "type": ["number", "null"] },
+        "episode_progress_m": { "type": ["number", "null"] },
+        "terminated": { "type": "boolean" },
+        "truncated": { "type": "boolean" }
+      }
+    },
+    "parameters": {
+      "type": "object",
+      "required": ["weights", "bias"],
+      "properties": {
+        "weights": { "type": "array", "items": { "$ref": "#/$defs/numbers" } },
+        "bias": { "$ref": "#/$defs/nullableNumbers" }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "required": [
+        "schema_version", "session", "slot", "step", "model_revision",
+        "time_s", "features", "source", "strategy", "action", "wheel_requests",
+        "activations"
+      ],
+      "properties": {
+        "schema_version": { "enum": [1, 2] },
+        "session": { "type": "string" },
+        "slot": { "$ref": "#/$defs/index" },
+        "step": { "$ref": "#/$defs/positiveIndex" },
+        "model_revision": { "$ref": "#/$defs/index" },
+        "table_state": { "$ref": "#/$defs/index" },
+        "time_s": { "type": "number" },
+        "features": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": ["number", "null"] }
+        },
+        "source": { "type": "string" },
+        "strategy": { "type": "string" },
+        "action": {
+          "anyOf": [
+            { "$ref": "#/$defs/index" },
+            { "$ref": "#/$defs/numbers", "minItems": 1 }
+          ]
+        },
+        "action_values": {
+          "$ref": "#/$defs/numbers",
+          "minItems": 1,
+          "maxItems": 32
+        },
+        "wheel_requests": {
+          "$ref": "#/$defs/numbers",
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "activations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": { "$ref": "#/$defs/numbers" }
+          }
+        },
+        "frame": { "$ref": "#/$defs/frame" },
+        "outcome": { "$ref": "#/$defs/outcome" },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": { "$ref": "#/$defs/parameters" }
+          }
+        }
+      },
+      "if": { "properties": { "schema_version": { "const": 1 } } },
+      "then": {
+        "properties": { "features": { "$ref": "#/$defs/numbers", "minItems": 3 } }
+      },
+      "dependentSchemas": {
+        "table_state": { "properties": { "action": { "$ref": "#/$defs/index" } } },
+        "action_values": {
+          "properties": {
+            "schema_version": { "const": 2 },
+            "action": { "$ref": "#/$defs/index" }
+          }
+        }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "required": ["kind", "schema_version", "session", "decision"],
+      "properties": {
+        "kind": { "const": "gym-decision" },
+        "schema_version": { "enum": [2, 3, 4] },
+        "session": { "$ref": "#/$defs/session" },
+        "decision": { "$ref": "#/$defs/decision" }
+      }
+    },
+    "step": {
+      "type": "object",
+      "required": ["step", "time_s"],
+      "properties": {
+        "step": { "$ref": "#/$defs/positiveIndex" },
+        "time_s": { "type": "number" }
+      }
+    },
+    "update": {
+      "type": "object",
+      "required": [
+        "model_revision", "time_s", "losses", "gradient_max", "weight_max_by_group"
+      ],
+      "properties": {
+        "model_revision": { "$ref": "#/$defs/positiveIndex" },
+        "time_s": { "type": "number" },
+        "losses": { "type": "object", "additionalProperties": { "type": "number" } },
+        "gradient_max": { "type": "number" },
+        "weight_max_by_group": { "$ref": "#/$defs/numbers" }
+      }
+    },
+    "manifest": {
+      "type": "object",
+      "required": ["format", "session", "slot", "steps"],
+      "properties": {
+        "format": { "const": "duckietown-gym-recording-v1" },
+        "session": { "$ref": "#/$defs/session" },
+        "slot": { "$ref": "#/$defs/index" },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 1024,
+          "items": { "$ref": "#/$defs/step" }
+        },
+        "updates": {
+          "type": "array",
+          "maxItems": 120,
+          "items": { "$ref": "#/$defs/update" }
+        }
+      }
+    }
+  }
+}

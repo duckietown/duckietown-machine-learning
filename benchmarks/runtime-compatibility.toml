@@ -1,0 +1,39 @@
+# Each row is an algorithm's reference workload, not every task it can solve.
+# Partial evidence predates a matched candidate or covers only part of the task.
+# For verified entries, link the run evidence and set release to the tag tested.
+
+[a2c]
+duckiematrix = { status = "partial", evidence = "Camera execution: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "unverified", evidence = "No linked Viewer playback of the simulator workload." }
+
+[bc]
+duckiematrix = { status = "partial", evidence = "Camera execution: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "partial", evidence = "Saved lane-pose Gym example, not the camera reference workload." }
+
+[dagger]
+duckiematrix = { status = "partial", evidence = "Camera Gym benchmark and a separate Realtime execution." }
+viewer = { status = "partial", evidence = "Historical Gym decisions and a Realtime recording." }
+
+[ddpg]
+duckiematrix = { status = "partial", evidence = "Camera execution: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "unverified", evidence = "No linked Viewer playback of the simulator workload." }
+
+[dqn]
+duckiematrix = { status = "partial", evidence = "Camera execution with discrete wheel pairs: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "partial", evidence = "Historical Gym decisions and action scores." }
+
+[ppo]
+duckiematrix = { status = "partial", evidence = "Camera execution: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "partial", evidence = "Historical Gym decisions and rolling playback." }
+
+[sac]
+duckiematrix = { status = "partial", evidence = "Camera execution: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "partial", evidence = "Historical Gym decision with actor and critic data." }
+
+[td3]
+duckiematrix = { status = "partial", evidence = "Camera execution: benchmarks/duckiematrix-loop.md" }
+viewer = { status = "unverified", evidence = "No linked Viewer playback of the simulator workload." }
+
+[tabular-q-learning]
+duckiematrix = { status = "partial", evidence = "Lane-telemetry execution: docs/src/tabular-q-learning.md" }
+viewer = { status = "partial", evidence = "Historical Gym recording with a Q-table." }

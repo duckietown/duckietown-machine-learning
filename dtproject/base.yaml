@@ -1,4 +1,4 @@
 #registry: docker.io
 organization: library
 repository: python
-tag: "3.11"
+tag: "3.12-slim"
