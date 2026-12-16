@@ -12,8 +12,8 @@ dynamic = ["version"]
 [project.optional-dependencies]
 rl = ["torch>=2.7,<2.8", "tensordict>=0.8.3,<0.9", "torchrl>=0.8.1,<0.9"]
 benchmarks = ["gymnasium>=1.3,<2", "numpy>=1.26"]
-duckiematrix = ["gym-duckiematrix>=0.2.0,<0.3"]
-realtime = ["duckietown-sdk>=0.4.0,<0.5"]
+duckiematrix = ["gym-duckiematrix @ git+https://github.com/duckietown/gym-duckiematrix.git@3733a5c4cb055b95ec83383deba3911c5825e003"]
+realtime = ["duckietown-sdk @ git+https://github.com/duckietown/duckietown-sdk.git@04964022c100b79d6ffc6d837ee68573e6534931"]
 
 [project.urls]
 Repository = "https://github.com/duckietown/duckietown-machine-learning"
